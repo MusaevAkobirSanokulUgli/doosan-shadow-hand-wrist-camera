@@ -2,9 +2,9 @@
 
 Where should the camera sit on a robot that uses a human-like hand? This version moves the RGB-D camera to a bracket behind the wrist of a Doosan M1013 with a Shadow Hand, checks clearance and visibility, and re-validates the full picking cycle.
 
-[![Demo](media/demo.gif)](videos/Doosan_cycle.mp4)
+[![Demo](media/demo.gif)](https://cdn.jsdelivr.net/gh/MusaevAkobirSanokulUgli/doosan-shadow-hand-wrist-camera@main/videos/Doosan_cycle.mp4)
 
-**[Watch the full video](videos/Doosan_cycle.mp4)** · [Slow-motion close-up of the grasp](videos/Five_finger_closeup.mp4)
+**[Watch the full video](https://cdn.jsdelivr.net/gh/MusaevAkobirSanokulUgli/doosan-shadow-hand-wrist-camera@main/videos/Doosan_cycle.mp4)** · [Slow-motion close-up of the grasp](https://cdn.jsdelivr.net/gh/MusaevAkobirSanokulUgli/doosan-shadow-hand-wrist-camera@main/videos/Five_finger_closeup.mp4)
 
 ![Isaac Sim](https://img.shields.io/badge/Isaac_Sim-4.5-76B900) ![Python](https://img.shields.io/badge/Python-3-3776AB) ![Validation](https://img.shields.io/badge/validation-simulation-555)
 
