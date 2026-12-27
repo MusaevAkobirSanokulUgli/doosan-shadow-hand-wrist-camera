@@ -1,0 +1,20 @@
+[
+  {
+    "case": 0,
+    "nominal_map_check": "ACCEPT",
+    "stale_if_bypassed_mm": 0.2948330223212219,
+    "recalibrated_first_frame_mm": 0.2948330223212219
+  },
+  {
+    "case": 1,
+    "nominal_map_check": "BLOCK",
+    "stale_if_bypassed_mm": 21.59250626275745,
+    "recalibrated_first_frame_mm": 0.27238018963134114
+  },
+  {
+    "case": 2,
+    "nominal_map_check": "BLOCK",
+    "stale_if_bypassed_mm": 46.12455731461657,
+    "recalibrated_first_frame_mm": 0.15561970670484945
+  }
+]

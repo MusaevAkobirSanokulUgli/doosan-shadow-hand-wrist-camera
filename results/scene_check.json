@@ -1,0 +1,48 @@
+{
+  "camera_in_palm_mm": [
+    -2.6247389886546735e-06,
+    98.99997894638656,
+    28.000031392788948
+  ],
+  "bracket_camera_angle_deg": 89.99999999999999,
+  "optical_origin_to_lens_mm": 0.14999999999999378,
+  "prims": 240,
+  "layers": 2,
+  "missing": [],
+  "joints": [
+    "joint_1",
+    "joint_2",
+    "joint_3",
+    "joint_4",
+    "joint_5",
+    "joint_6",
+    "robot0_FFJ3",
+    "robot0_FFJ2",
+    "robot0_FFJ1",
+    "robot0_FFJ0",
+    "robot0_MFJ3",
+    "robot0_MFJ2",
+    "robot0_MFJ1",
+    "robot0_MFJ0",
+    "robot0_RFJ3",
+    "robot0_RFJ2",
+    "robot0_RFJ1",
+    "robot0_RFJ0",
+    "robot0_LFJ4",
+    "robot0_LFJ3",
+    "robot0_LFJ2",
+    "robot0_LFJ1",
+    "robot0_LFJ0",
+    "robot0_THJ4",
+    "robot0_THJ3",
+    "robot0_THJ2",
+    "robot0_THJ1",
+    "robot0_THJ0"
+  ],
+  "cameras": [
+    "/World/Doosan/flange_link/RGBD/Imager",
+    "/World/Studio",
+    "/World/ThumbView"
+  ],
+  "bottle_free": true
+}

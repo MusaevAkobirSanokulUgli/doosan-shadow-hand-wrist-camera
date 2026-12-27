@@ -1,0 +1,9 @@
+{
+ "experiment": "Fixed target, separate PhysX run before vision cases. Used only for release compensation.",
+ "grasp_mm": [812, 45, 94],
+ "place_command_mm": [780, -275, 94],
+ "settled_center_mm": [775.76, -270.14, 94.01],
+ "trim_xy_mm": [4.2,-4.9],
+ "frame": "robot base",
+ "valid_for": "simulated Shadow palm, upright 115 g bottle and current two-stage release only"
+}

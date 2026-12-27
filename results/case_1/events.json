@@ -1,0 +1,134 @@
+[
+  {
+    "time_s": 0.0,
+    "event": "MASTER_CALIBRATED",
+    "fit": 32,
+    "held_out": 12,
+    "max_mm": 0.22979941880640328,
+    "rms_mm": 0.11543016860738116
+  },
+  {
+    "time_s": 2.0,
+    "event": "HAND_READY_MOCK",
+    "coil": 161
+  },
+  {
+    "time_s": 4.6,
+    "event": "STOP_REQUEST",
+    "xy_mm": [
+      858.8690747467814,
+      45.17397926940631
+    ],
+    "uv": [
+      372.3153991699219,
+      157.22984313964844
+    ],
+    "diameter_mm": 34.51222207533055,
+    "depth_error_mm": 0.014941663282364015,
+    "drift_px": 0.17381027794189444
+  },
+  {
+    "time_s": 6.1,
+    "event": "XY_ACCEPTED",
+    "writes": [
+      [
+        203,
+        0
+      ],
+      [
+        200,
+        1
+      ],
+      [
+        201,
+        343
+      ],
+      [
+        202,
+        153
+      ],
+      [
+        203,
+        1
+      ],
+      [
+        204,
+        1
+      ],
+      [
+        203,
+        0
+      ]
+    ],
+    "words": [
+      1,
+      343,
+      153,
+      1
+    ],
+    "ack": 1,
+    "target_mm": [
+      814.3000000000001,
+      45.3,
+      94.0
+    ],
+    "first_to_final_mm": 44.52648553347859
+  },
+  {
+    "time_s": 13.250001,
+    "event": "GRIP_REQUEST",
+    "hr162": 1,
+    "tcp_error_mm": 0.31020174791544936
+  },
+  {
+    "time_s": 16.650001,
+    "event": "CONTACT_VERIFIED",
+    "steps": 96,
+    "five_together": 96,
+    "per_digit": {
+      "index": 96,
+      "middle": 96,
+      "ring": 96,
+      "little": 96,
+      "thumb": 96
+    }
+  },
+  {
+    "time_s": 16.650001,
+    "event": "GRIP_TIMER_DONE",
+    "hr163": 1
+  },
+  {
+    "time_s": 19.350001,
+    "event": "LIFT_VERIFIED",
+    "proof_mm": 26.077
+  },
+  {
+    "time_s": 22.050001,
+    "event": "TRANSFER_CONTACTS",
+    "steps": 648,
+    "five_together": 648,
+    "per_digit": {
+      "index": 648,
+      "middle": 648,
+      "ring": 648,
+      "little": 648,
+      "thumb": 648
+    }
+  },
+  {
+    "time_s": 24.083335,
+    "event": "RELEASE_REQUEST",
+    "hr162": 2
+  },
+  {
+    "time_s": 27.483335,
+    "event": "RELEASE_TIMER_DONE",
+    "hr163": 2
+  },
+  {
+    "time_s": 33.983335,
+    "event": "CYCLE_COMPLETE",
+    "clear": true
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "python": "3.12.13",
+  "opencv": "4.11.0",
+  "samples": 50,
+  "median_ms": 77.14992098044604,
+  "p95_ms": 84.30899492232129,
+  "host": "x86_64",
+  "resolution": [
+    800,
+    600
+  ],
+  "scope": "CPU full path, warm arrays in RAM, one OpenCV and BLAS thread, excludes camera and network"
+}

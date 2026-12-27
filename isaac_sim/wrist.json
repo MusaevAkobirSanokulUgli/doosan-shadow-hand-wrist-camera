@@ -1,0 +1,8 @@
+{
+  "source": "User specified dorsal mount. Simulation dimensions are estimates.",
+  "frame": "palm +Y is dorsal, -Y is flexion. Optical +Z looks forward.",
+  "xyz_mm": [0, 99, 54],
+  "tilt_toward_dorsum_deg": 6.7,
+  "camera_roll_deg": 180,
+  "cases_delta_mm_deg": [[0, -6, -2], [0, 0, 0], [0, 9, 2]]
+}

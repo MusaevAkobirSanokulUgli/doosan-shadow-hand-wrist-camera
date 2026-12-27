@@ -1,0 +1,30 @@
+test_camera_moved (__main__.Tests.test_camera_moved) ... ok
+test_crosswise_mount (__main__.Tests.test_crosswise_mount) ... ok
+test_fast_equivalence (__main__.Tests.test_fast_equivalence) ... ok
+test_five_finger_physics (__main__.Tests.test_five_finger_physics) ... ok
+test_hand_articulation (__main__.Tests.test_hand_articulation) ... ok
+test_hand_edges (__main__.Tests.test_hand_edges) ... ok
+test_housing_clearance (__main__.Tests.test_housing_clearance) ... ok
+test_invalid_board (__main__.Tests.test_invalid_board) ... ok
+test_invalid_commands (__main__.Tests.test_invalid_commands) ... ok
+test_lost_ack (__main__.Tests.test_lost_ack) ... ok
+test_lost_bottle (__main__.Tests.test_lost_bottle) ... ok
+test_missing_depth (__main__.Tests.test_missing_depth) ... ok
+test_no_ack (__main__.Tests.test_no_ack) ... ok
+test_not_clear (__main__.Tests.test_not_clear) ... ok
+test_register_integrity (__main__.Tests.test_register_integrity) ... ok
+test_restarted (__main__.Tests.test_restarted) ... ok
+test_signed_duplicate (__main__.Tests.test_signed_duplicate) ... ok
+test_single_stop (__main__.Tests.test_single_stop) ... ok
+test_stale_capture (__main__.Tests.test_stale_capture) ... ok
+test_swap_real_mount (__main__.Tests.test_swap_real_mount) ... ok
+test_three_cycles (__main__.Tests.test_three_cycles) ... ok
+test_unhealthy (__main__.Tests.test_unhealthy) ... ok
+test_unsettled (__main__.Tests.test_unsettled) ... ok
+test_unstable (__main__.Tests.test_unstable) ... ok
+test_wrong_height (__main__.Tests.test_wrong_height) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 4.905s
+
+OK

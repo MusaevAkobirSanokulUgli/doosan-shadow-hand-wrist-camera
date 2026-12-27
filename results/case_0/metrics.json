@@ -1,0 +1,141 @@
+{
+  "case": 0,
+  "flange_T_camera": [
+    [
+      -1.0,
+      -1.2246467991473532e-16,
+      0.0,
+      0.0
+    ],
+    [
+      1.2205287856772908e-16,
+      -0.9966373868180365,
+      0.08193850863004093,
+      0.093
+    ],
+    [
+      -1.003457323206874e-17,
+      0.08193850863004093,
+      0.9966373868180365,
+      0.054
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "hand_model": "Shadow Hand, wrist replaced by M1013 flange",
+  "hand_joint_order": [
+    "robot0_FFJ3",
+    "robot0_FFJ2",
+    "robot0_FFJ1",
+    "robot0_FFJ0",
+    "robot0_MFJ3",
+    "robot0_MFJ2",
+    "robot0_MFJ1",
+    "robot0_MFJ0",
+    "robot0_RFJ3",
+    "robot0_RFJ2",
+    "robot0_RFJ1",
+    "robot0_RFJ0",
+    "robot0_LFJ4",
+    "robot0_LFJ3",
+    "robot0_LFJ2",
+    "robot0_LFJ1",
+    "robot0_LFJ0",
+    "robot0_THJ4",
+    "robot0_THJ3",
+    "robot0_THJ2",
+    "robot0_THJ1",
+    "robot0_THJ0"
+  ],
+  "closure": {
+    "steps": 96,
+    "five_together": 96,
+    "per_digit": {
+      "index": 96,
+      "middle": 96,
+      "ring": 96,
+      "little": 96,
+      "thumb": 96
+    }
+  },
+  "transfer": {
+    "steps": 648,
+    "five_together": 648,
+    "per_digit": {
+      "index": 648,
+      "middle": 648,
+      "ring": 648,
+      "little": 648,
+      "thumb": 648
+    }
+  },
+  "release_trim_mm": [
+    4.2,
+    -4.9
+  ],
+  "calibration": {
+    "fit": 36,
+    "held_out": 12,
+    "max_mm": 0.18344177528138716,
+    "rms_mm": 0.08564779165347185
+  },
+  "stop_count": 1,
+  "stop_s": 4.6,
+  "ack_s": 4.7,
+  "zero_setpoint_s": 5.3,
+  "fresh_mm": [
+    [
+      814.2187197777263,
+      6.231877060480265
+    ],
+    [
+      814.2546182201083,
+      6.233278698386007
+    ],
+    [
+      814.2872055011051,
+      6.1541191488920095
+    ],
+    [
+      814.3151798723702,
+      6.165710484897283
+    ],
+    [
+      814.3139299953265,
+      6.152994390747428
+    ]
+  ],
+  "words": [
+    1,
+    343,
+    65298,
+    1
+  ],
+  "target_mm": [
+    814.3000000000001,
+    6.2,
+    94.0
+  ],
+  "preclose_mm": [
+    814.0383958816528,
+    5.998617969453335,
+    94.00001168251038
+  ],
+  "center_xy_error_mm": 0.33013851178453785,
+  "tcp_error_mm": 0.3115841044171686,
+  "proof_lift_mm": 26.08119696378708,
+  "min_transfer_lift_mm": 141.0561203956604,
+  "slip_mm": 0.19199116598595914,
+  "place_error_mm": 0.3660639212058098,
+  "final_mm": [
+    779.7587513923645,
+    -275.275319814682,
+    94.00095045566559
+  ],
+  "upright_cos": 0.9999999995420259,
+  "success": true
+}

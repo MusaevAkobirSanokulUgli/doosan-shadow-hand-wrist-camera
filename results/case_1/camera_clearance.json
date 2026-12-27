@@ -1,0 +1,6 @@
+{
+  "min_estimated_mm": 81.37910375889624,
+  "link": "robot0_thproximal",
+  "time_s": 14.3,
+  "method": "10 Hz joint trace, finger capsules vs lens housing box only"
+}
